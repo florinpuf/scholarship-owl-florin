@@ -1,0 +1,16 @@
+{
+  "extends": "./.nuxt/tsconfig.json",
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "resolveJsonModule": true,
+    "jsx": "preserve",
+    "paths": {
+      "@/*": ["./*"],
+      "#app": [".nuxt"],
+      "#build": [".nuxt"],
+      "#head": [".nuxt/head"],
+      "#vue-router": [".nuxt/vue-router"]
+    }
+  }
+}
